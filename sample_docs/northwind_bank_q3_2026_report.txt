@@ -1,0 +1,20 @@
+NORTHWIND BANK (FICTIONAL) - THIRD QUARTER 2026 REPORT TO SHAREHOLDERS
+This is a fictional sample document created to demonstrate the chatbot.
+
+1. Highlights
+Net income for the third quarter was $412 million, up 8% from $381 million in the same quarter last year. Diluted earnings per share were $1.62. Return on equity was 13.4%. Total revenue reached $1.94 billion, driven by higher net interest income and stronger wealth management fees.
+
+2. Net interest income
+Net interest income rose 6% year over year to $1.21 billion. Net interest margin was 2.41%, up 5 basis points from the prior quarter, as deposit costs stabilised and loan yields increased. Average loans grew 4% to $96.3 billion, led by commercial lending.
+
+3. Credit quality
+The provision for credit losses was $138 million, compared with $102 million a year ago, reflecting higher impaired balances in the commercial real estate portfolio. Gross impaired loans were 0.52% of total loans. The allowance for credit losses covers 2.1 times impaired loans.
+
+4. Capital and liquidity
+The Common Equity Tier 1 (CET1) ratio was 12.8%, well above the regulatory minimum of 10.5%. The liquidity coverage ratio was 131%. The bank repurchased 2.1 million common shares during the quarter and declared a quarterly dividend of $0.74 per share, payable on January 15, 2027.
+
+5. Segment results
+Personal and Commercial Banking earned $251 million. Wealth Management earned $97 million, with assets under management of $142 billion, up 11% year over year. Capital Markets earned $64 million, down 3% because of lower trading revenue.
+
+6. Outlook
+Management expects low-to-mid single digit loan growth in 2027 and a stable net interest margin. Expenses are expected to grow about 3%, as the bank continues to invest in digital channels and AI-based fraud detection.

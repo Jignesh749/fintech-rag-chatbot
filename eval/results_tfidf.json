@@ -1,0 +1,7 @@
+{
+  "retriever": "tfidf",
+  "chunks_indexed": 13,
+  "questions": 12,
+  "hit_rate_at_3": 1.0,
+  "answer_contains_expected": 0.833
+}

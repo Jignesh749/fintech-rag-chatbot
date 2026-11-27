@@ -1,0 +1,14 @@
+[
+  {"question": "What was Northwind's net income in Q3?", "expected": "$412 million", "source": "northwind_bank_q3_2026_report.txt"},
+  {"question": "What is the CET1 ratio?", "expected": "12.8%", "source": "northwind_bank_q3_2026_report.txt"},
+  {"question": "How much was the provision for credit losses?", "expected": "$138 million", "source": "northwind_bank_q3_2026_report.txt"},
+  {"question": "What dividend was declared and when is it paid?", "expected": "$0.74", "source": "northwind_bank_q3_2026_report.txt"},
+  {"question": "What is the net interest margin?", "expected": "2.41%", "source": "northwind_bank_q3_2026_report.txt"},
+  {"question": "How much are assets under management in wealth?", "expected": "$142 billion", "source": "northwind_bank_q3_2026_report.txt"},
+  {"question": "What expense growth does management expect?", "expected": "3%", "source": "northwind_bank_q3_2026_report.txt"},
+  {"question": "How much is rent each month?", "expected": "$1,850", "source": "personal_budget_notes.txt"},
+  {"question": "What interest rate is on the line of credit?", "expected": "9.9%", "source": "personal_budget_notes.txt"},
+  {"question": "How big is the emergency fund right now?", "expected": "$7,400", "source": "personal_budget_notes.txt"},
+  {"question": "When should the RRSP be rebalanced?", "expected": "January", "source": "personal_budget_notes.txt"},
+  {"question": "What is the monthly take-home pay?", "expected": "$5,200", "source": "personal_budget_notes.txt"}
+]
